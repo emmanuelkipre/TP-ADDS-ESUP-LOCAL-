@@ -1,0 +1,16 @@
+Prenom;Nom;Login;UPN;Site;Profil;OU
+Lucas;Martin;lucas.martin;lucas.martin@esup.local;PARIS;Etudiants;OU=Etudiants,OU=Utilisateurs,OU=PARIS,OU=ESUP,DC=esup,DC=local
+Emma;Bernard;emma.bernard;emma.bernard@esup.local;PARIS;Etudiants;OU=Etudiants,OU=Utilisateurs,OU=PARIS,OU=ESUP,DC=esup,DC=local
+Hugo;Dubois;hugo.dubois;hugo.dubois@esup.local;PARIS;Etudiants;OU=Etudiants,OU=Utilisateurs,OU=PARIS,OU=ESUP,DC=esup,DC=local
+Léa;Thomas;lea.thomas;lea.thomas@esup.local;PARIS;Etudiants;OU=Etudiants,OU=Utilisateurs,OU=PARIS,OU=ESUP,DC=esup,DC=local
+Julien;Robert;julien.robert;julien.robert@esup.local;PARIS;Intervenants;OU=Intervenants,OU=Utilisateurs,OU=PARIS,OU=ESUP,DC=esup,DC=local
+Sophie;Richard;sophie.richard;sophie.richard@esup.local;PARIS;Administration;OU=Administration,OU=Utilisateurs,OU=PARIS,OU=ESUP,DC=esup,DC=local
+Thomas;Petit;thomas.petit;thomas.petit@esup.local;PARIS;IT;OU=IT,OU=Utilisateurs,OU=PARIS,OU=ESUP,DC=esup,DC=local
+Chloé;Durand;chloe.durand;chloe.durand@esup.local;LYON;Etudiants;OU=Etudiants,OU=Utilisateurs,OU=LYON,OU=ESUP,DC=esup,DC=local
+Nathan;Leroy;nathan.leroy;nathan.leroy@esup.local;LYON;Etudiants;OU=Etudiants,OU=Utilisateurs,OU=LYON,OU=ESUP,DC=esup,DC=local
+Camille;Moreau;camille.moreau;camille.moreau@esup.local;LYON;Intervenants;OU=Intervenants,OU=Utilisateurs,OU=LYON,OU=ESUP,DC=esup,DC=local
+Inès;Simon;ines.simon;ines.simon@esup.local;LYON;Administration;OU=Administration,OU=Utilisateurs,OU=LYON,OU=ESUP,DC=esup,DC=local
+Louis;Laurent;louis.laurent;louis.laurent@esup.local;NANTES;Etudiants;OU=Etudiants,OU=Utilisateurs,OU=NANTES,OU=ESUP,DC=esup,DC=local
+Manon;Lefebvre;manon.lefebvre;manon.lefebvre@esup.local;NANTES;Etudiants;OU=Etudiants,OU=Utilisateurs,OU=NANTES,OU=ESUP,DC=esup,DC=local
+Antoine;Michel;antoine.michel;antoine.michel@esup.local;NANTES;Intervenants;OU=Intervenants,OU=Utilisateurs,OU=NANTES,OU=ESUP,DC=esup,DC=local
+Sarah;Fournier;sarah.fournier;sarah.fournier@esup.local;NANTES;IT;OU=IT,OU=Utilisateurs,OU=NANTES,OU=ESUP,DC=esup,DC=local
